@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f8fafc;
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+}
+
+/*@import "tailwindcss";
+
+:root {
+  --noah-navy: #0F1E3D;
+  --noah-blue: #3B82F6;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: white;
+}
+
+@keyframes floatCard {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-floatCard {
+  animation: floatCard 4s ease-in-out infinite;
+}*/

@@ -1,0 +1,102 @@
+/*
+========================================
+NOAH TECH — STACK Y HERRAMIENTAS USADAS
+========================================
+
+ FRONTEND
+----------------------------------------
+- React.js
+- Tailwind CSS
+- Lucide React
+- React Icons
+
+ BACKEND / CLOUD
+----------------------------------------
+- Supabase
+- Vercel
+
+CONTROL DE VERSIONES
+----------------------------------------
+- Git
+- GitHub
+
+EDITOR
+----------------------------------------
+- Visual Studio Code
+ENTORNO
+----------------------------------------
+- Node.js v24.15.0
+- npm v11.12.1
+
+DEPENDENCIAS INSTALADAS
+----------------------------------------
+
+npm install tailwindcss
+npm install lucide-react
+npm install react-icons
+npm install @supabase/supabase-js
+
+HERRAMIENTAS GLOBALES
+----------------------------------------
+Git for Windows (64-bit)
+
+CONFIGURACIÓN TAILWIND
+----------------------------------------
+
+darkMode: "class"
+
+Animaciones personalizadas:
+- animate-fadeUp
+
+COMPONENTES CREADOS
+----------------------------------------
+- ThemeToggle.jsx
+- Services.jsx
+- Portfolio.jsx
+- Standards.jsx
+- Technologies.jsx
+- Contact.jsx
+FUNCIONALIDADES IMPLEMENTADAS
+----------------------------------------
+- Dark Mode dinámico
+- Navegación SPA con useState
+- Cards interactivas
+- Hover animations
+- Glassmorphism UI
+- Responsive Design
+- Dynamic document.title
+- Tech Stack Showcase
+- Contact Form UI
+- Premium Navbar
+- Animated Hero Section
+
+ DESPLIEGUE
+----------------------------------------
+- GitHub Repository
+- Vercel Hosting
+- Supabase Database
+
+COMANDOS IMPORTANTES
+----------------------------------------
+
+Instalar dependencias:
+npm install
+
+Ejecutar proyecto:
+npm start
+
+Build producción:
+npm run build
+
+Inicializar Git:
+git init
+
+Subir cambios:
+git add .
+git commit -m "update"
+git push
+
+========================================
+NOAH TECH © 2026
+========================================
+*/
